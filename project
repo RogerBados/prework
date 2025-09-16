@@ -1,0 +1,59 @@
+#variables
+storeName ='Placeholder Store'
+option1='Placeholder1'
+option2='Placeholder2'
+option3='Placeholder3'
+option4='Placeholder4'
+option5='Placeholder5'
+
+#user info
+nameOfUser=''
+ageOfUser = 0
+userInput = 0
+
+#scripting
+print(f'Welcome to {storeName}, We hope you find our services to be usefull')
+nameOfUser =input('What is your name?').strip()
+print(f'Nice to meet you, {nameOfUser}') 
+ageOfUser = input(f'How old are you { nameOfUser}?')
+
+#menu
+def menu():
+    loopEnd = False
+    while loopEnd == False:
+        print(f'''Here is our service menu, please choose the option that best fits your needs!
+          ---------------------------------------
+          |\  /| |== |\  | |  |
+          | \/ | |-- | \ | |  |
+          |    | |__ |  \| |__|
+          ----------------------------------------
+          1| {option1}
+          2| {option2}
+          3| {option3}
+          4| {option4}
+          5| {option5}
+          6| 'Exit'
+          ----------------------------------------
+          ''')
+        userInput =f'{input('What would best describe your needs?')}'
+        if userInput == '1':
+                print("You've selected placeholder 1")
+                break
+        elif userInput == '2':
+                print("you've selected Placeholder 2")
+                break
+        elif userInput == '3':
+                print("you've selected Placeholder 3")
+                break
+        elif userInput == '4':
+                print("you've selected Placeholder 4")
+                break
+        elif userInput == '5':
+                print("you've selected Placeholder 5")
+                break
+        elif userInput == '6':
+                print(f'Have a nice day {nameOfUser}!')
+                loopEnd = True
+        else:
+                print('option invalid, please pick from the menu options')
+menu()               
